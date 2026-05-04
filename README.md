@@ -185,7 +185,7 @@ If you use KODA, refer to:
 
 **KODA: Knowledge-Oriented Data Abstraction**  
 Schema-first format for LLM token optimization  
-GitHub: [https://github.com/yourname/koda](https://github.com/yourname/koda)
+GitHub: [https://github.com/Om7045/koda](https://github.com/Om7035/koda)
 
 ---
 
