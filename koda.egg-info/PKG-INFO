@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: koda
+Version: 0.1.0
+Summary: A simple encoder/decoder library
+Project-URL: Homepage, https://github.com/Om7035/koda
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# Koda
+
+A simple and efficient encoder/decoder library.
+
+## Project Structure
+- `koda/`: Main package
+- `tests/`: Unit tests
+- `examples/`: Sample usage and data files

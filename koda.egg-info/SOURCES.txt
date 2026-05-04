@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+koda/__init__.py
+koda/decoder.py
+koda/encoder.py
+koda/schema.py
+koda/utils.py
+koda.egg-info/PKG-INFO
+koda.egg-info/SOURCES.txt
+koda.egg-info/dependency_links.txt
+koda.egg-info/top_level.txt
+tests/test_roundtrip.py
